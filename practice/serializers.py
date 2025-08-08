@@ -11,3 +11,9 @@ class SubmissionSerializer(serializers.ModelSerializer):
   class Meta:
     model=Submission
     fields='__all__'
+
+
+class TestCaseSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = TestCase
+        fields = ['id', 'problem', 'input_data', 'expected_output', 'is_hidden']
